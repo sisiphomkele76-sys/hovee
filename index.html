@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Portfolio</title>
+        <meta name="description" content="Sisipho Mkele's personal portfolio showcasing skills,project,and education.">
+        <meta name="author" content="Sisipho Mkele">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <style>
+            body{
+                font-family:'Arial', sans-serif;
+                color: #fff;
+                margin: 0;
+                padding: 0;
+                background-color: #001D39;
+            }
+            header{
+                background-color: #0A4174;
+                text-align: center;
+                text-decoration: none;
+                margin: 0px;
+                padding: 20px;
+                color: #fff;
+            }
+            nav{
+                text-align: center;
+                text-decoration: none;
+                background-color: #49769F;
+                margin: 0;
+                padding: 19px;
+            }
+            a{
+                color: #fff;
+                text-align: center;
+                text-decoration: none;
+                padding: 15px;
+            }
+            a:hover{
+                background-color: #001D39;
+                border-radius: 5px;
+                text-decoration: none;
+            }
+            ul.a{
+                list-style-type: circle;
+            }
+            section{
+                margin-bottom: 20px;
+                margin-top: 20px;
+                padding: 20px;
+                border-radius: 40px;
+            }
+            #About{
+                display: flex;
+                align-items: flex-start;
+                padding: 20px;
+                gap: 10px;
+            }
+            #summary-text{
+                flex: 1;
+            }
+            #summary-video{
+                flex: 1;
+                width: 500px;
+                height: 200px;
+            }
+            #About{
+                background-color: #6EA2B3 ;
+                margin: 10;
+                padding: 20px;
+
+            }
+            #Education{
+                background-color:#6EA2B3;
+                margin: 10;
+                padding: 20px;
+            }
+            #Skills{
+                background-color:#6EA2B3;
+                margin: 10;
+                padding: 20px;
+            }
+            #Contact{
+                background-color: #6EA2B3;
+                justify-content: space-between;
+                display: flex;
+                padding:20px;
+            }
+            .contact-info,ul{
+                list-style: none;
+                padding: 0;
+            }
+            #form{
+                flex: 1px;
+            }
+            #info{
+                flex: 1px;
+            }
+            .contact-info ,li{
+                margin-bottom: 10px;
+            }
+            .contact-form input,
+            .contact-form textarea{
+                width: 95%;
+                padding: 10px;
+                margin-bottom: 15px;
+                border: 1px solid#ccc;
+                border-radius: 4px;
+            }
+            .contact-form button{
+                width: 95%;
+                padding: 12px;
+                background-color: #333;
+                color: #fff;
+                border: none;
+                cursor: pointer;
+
+            }
+            footer{
+                text-align: center;
+                padding: 10px;
+                background-color: #0A4174;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+           <h1>Welcome To My Portfolio</h1>
+        </header>
+        <nav>
+            <a href="#About"><i class="fas fa-user"></i>About</a>
+            <a href="#Education"><i class="fas fa-graduation-cap"></i>Education</a>
+            <a href="#Skills"><i class="fas fa-code"></i>Skills</a>
+            <a href="#Projects"><i class="fas fa-briefcase"></i>Projects</a>
+            <a href="#Contact"><i class="fas fa-envelope"></i>Contact</a>
+        </nav>
+        <main>
+            <section id="About">
+                <summary id="summary-text">
+                    <h2>About Me</h2>
+                    <p>Hello!I'm Sisipho Mkele ,a passionate and driven individual  aspiring to become a web developer.<br>I'm eager to learn ,grow and build a career in tech industry.With the foundation in relevant education,I'm actively honing my skills in HTML,CSS,Javascript <br>and more excited to take on challenges.</p>
+                </summary>
+                <summary id="summary-video">
+                <video id="summary-video" width="500px" controls>
+                    <source src="LELONA.mp4" type="video/mp4">
+                </video>
+                </summary>
+                </section>
+            <section id="Education">
+                <ul>
+                    <li>School Name:Tyhilulwazi Senior Secondary School.</li>
+                    <li>Location:Gqeberha,South Africa </li>
+                    <li>Graduation Year:2026</li>
+                </ul>
+            </section>
+            <section id="Skills">
+                <h2> Technical Skills</h2>
+                <P><b>Front-End Development</b></P>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>Python</li>
+                    <li>SQL</li>
+                </ul>
+                <h2>Back-End & Programming</h2>
+                <ul>
+                    <li>Python</li>
+                </ul>
+                <h2>Frameworks</h2>
+                <ul>
+                    <li>Flask</li>
+                    <li>Django</li>
+                </ul>
+                <h2>Database Management System</h2>
+                <ul>
+                    <li>SQL(Structured Query Language)</li>
+                    <li>Relational Database Concepts</li>
+                    <li>MySQL</li>
+                    <li>MariaDB</li>
+                </ul>
+                <h2>Operating System </h2>
+                <ul>
+                <li>Linux
+                <ul class="a">
+                        <li><b>Kali Linux (Debian-based distribution for security & penetration testing)</b></li>
+                </ul>
+                </li>
+                </ul>
+                <ul>
+                    <h2>Development Tools</h2>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                    <li>VS Code</li>
+                </ul>
+                <hr>
+                <h2>Core Competencies</h2>
+                <ul>
+                    <li>Responsive Web Design</li>
+                    <li>Front-End & Back-End Integration</li>
+                    <li>Version Control & Collaboration</li>
+                    <li>Problem Solving & Troubleshooting</li>
+                    <li>Command Line & Linux Environment Usage</li>
+                </ul>
+                <hr>
+                <h2>Career Goal</h2>
+                <p> To grow as a Full-Stack Development by contributing to real-world projects,building scalable<br>web applications,strengthening database and back-end architecture skills,and collaborating<br>in innovative development teams. </p>
+                <hr>
+                </section>
+            <section id="Contact">
+                <div class="contact-info">
+                    <h2>Contact</h2>
+                <a href="milto:sisiphomkele76@gmail.com" target="blank"><i class="fas fa-envelope"></i>Email:sisiphomkele76@gmail.com</a>
+                <br>
+                <a href="http://github.com/sisiphomkele76-" target="blank"><i class="fab fa-github"></i>Github Profile</a>
+                <br>
+                <a href="https://www.linkedin.com/in/sisipho-mkele-a66867395" target="blank"><i class="fab fa-linkedin"></i>LinkediIn Profile</a>
+                <br>
+                <a href="tel:078 720 7994" ><i class="fas fa-phone"></i>Phone: 078 720 7994</a>
+                <br>
+                <a href="Location:Gqeberha 6059" target="_blank"><i class="fas fa-map-maker-alt"></i>Location</a>
+                </div>
+                <div class="contact-form">
+                    <form action="contact-info">
+                        <input type="name" name="fullName" placeholder="Full Name" required>
+                        <input type="tel" name="phone" placeholder="Phone Number" required>
+                        <input type="email" name="email" placeholder="Email" required>
+                        <textarea name="message" placeholder="Your Message" required></textarea>
+                        <button type="submit">Send Message</button>
+                    </form>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy;2026 Sisipho Mkele All Rights Reversed</p>
+        </footer>
+    </body>
+</html>
